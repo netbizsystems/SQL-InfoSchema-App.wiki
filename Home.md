@@ -1,1 +1,2 @@
-Welcome to the SQL-InfoSchema-App wiki!
+Welcome to the SQL-InfoSchema-App Wiki!
+
